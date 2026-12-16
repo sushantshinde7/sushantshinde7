@@ -104,11 +104,12 @@ I specialize in translating design ideas into smooth, accessible, and performanc
 
 ---
 
-### 📊 Finsights
+### 📊 Finsights ![Featured](https://shields.io★_Featured_Project-181717?style=flat)
+
 > Personal finance management and financial analytics application with authentication, transaction management, and interactive data visualizations
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat&logo=vercel&logoColor=white)](https://finsights-web.vercel.app/)
-[![GitHub](https://img.shields.io/badge/Source-181717?style=flat&logo=github&logoColor=white)](https://github.com/sushantshinde7/finsights)
+[![Live Demo](https://shields.io)](https://vercel.app)
+[![GitHub](https://shields.io)](https://github.com)
 
 - Firebase Authentication with Email/Password, Google Sign-In, session persistence, and protected routing
 - Guest and authenticated user experiences with route guards, permission-aware UI, and authentication prompts
@@ -117,6 +118,7 @@ I specialize in translating design ideas into smooth, accessible, and performanc
 - Responsive dashboard architecture with reusable components, error boundaries, loading states, dark mode, and backend-ready service layers
 - Built with **React 19 · Vite · React Router · Firebase · Context API · Recharts · Lucide React · CSS**
 ---
+
 
 ### 🕒 React Time Tools
 > Production-ready time management app — alarms, timers, stopwatch, and world clocks
