@@ -19,7 +19,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 👋 About Me
+## 👋 About Mee
 
 I'm a **Computer Engineering graduate (2022, University of Mumbai)** and a self-driven Front-End Developer with a strong focus on **React, JavaScript, and scalable UI architectures**.
 
