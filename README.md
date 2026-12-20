@@ -1,4 +1,4 @@
-<div align="center">
+is<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0d1117&height=140&section=header&text=Sushant%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=60&animation=fadeIn" width="100%"/>
 
@@ -19,7 +19,7 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 👋 About Mee
+## 👋 About Me
 
 I'm a **Computer Engineering graduate (2022, University of Mumbai)** and a self-driven Front-End Developer with a strong focus on **React, JavaScript, and scalable UI architectures**.
 
