@@ -49,7 +49,7 @@ I specialize in translating design ideas into smooth, accessible, and performanc
 
 ### Languages
 ![JavaScript](https://img.shields.io/badge/JavaScript-2F2F2F?logo=javascript&logoColor=F7DF1E&style=flat)
-![HTML5](https://img.shields.io/badge/HTML5-8B3A3A?logo=html5&logoColor=white&style=flat)
+![HTML5](https://img.Iaysndiields.io/badge/HTML5-8B3A3A?logo=html5&logoColor=white&style=flat)
 ![CSS3](https://img.shields.io/badge/CSS3-1E3A5F?logo=css3&logoColor=white&style=flat)
 ![Python](https://img.shields.io/badge/Python-355E3B?logo=python&logoColor=FFD43B&style=flat)
 ![SQL](https://img.shields.io/badge/SQL-5A2A27?logo=mysql&logoColor=white&style=flat)
@@ -224,6 +224,7 @@ I specialize in translating design ideas into smooth, accessible, and performanc
 ## 🌏 Beyond the Code
 
 - 🗣️ **Languages:** English · Marathi · Hindi
+added habitly new project
 - 🎨 I care deeply about design details — spacing, typography, and motion aren't afterthoughts
 - 🧩 I enjoy breaking down UI problems into reusable, composable pieces
 - 📖 Always reading — currently exploring system design fundamentals and frontend architecture patterns
