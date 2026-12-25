@@ -1,4 +1,4 @@
-is<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:0d1117&height=140&section=header&text=Sushant%20Shinde&fontSize=42&fontColor=ffffff&fontAlignY=60&animation=fadeIn" width="100%"/>
 
